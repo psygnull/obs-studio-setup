@@ -1,0 +1,656 @@
+{
+  "name": "AI Quantum Studio - macOS Recovery",
+  "AuxAudioDevice1": {
+    "prev_ver": 553648131,
+    "name": "Mic/Aux",
+    "uuid": "81913fd1-5317-4dba-88ba-00000000006b",
+    "id": "coreaudio_input_capture",
+    "versioned_id": "coreaudio_input_capture",
+    "settings": {},
+    "mixers": 255,
+    "sync": 0,
+    "flags": 0,
+    "volume": 1.0,
+    "balance": 0.5,
+    "enabled": true,
+    "muted": true,
+    "monitoring_type": 0,
+    "monitoring_enabled": false,
+    "hotkeys": {},
+    "private_settings": {}
+  },
+  "sources": [
+    {
+      "prev_ver": 553648131,
+      "name": "macOS Screen 1",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000064",
+      "id": "screen_capture",
+      "versioned_id": "screen_capture",
+      "settings": {},
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "filters": [
+        {
+          "prev_ver": 553648131,
+          "name": "Hide macOS menu bar",
+          "uuid": "81913fd1-5317-4dba-88ba-00000000006c",
+          "id": "crop_filter",
+          "versioned_id": "crop_filter",
+          "settings": {
+            "top": 56
+          },
+          "mixers": 0,
+          "sync": 0,
+          "flags": 0,
+          "volume": 1.0,
+          "balance": 0.5,
+          "enabled": true,
+          "muted": false,
+          "monitoring_type": 0,
+          "monitoring_enabled": false,
+          "hotkeys": {},
+          "private_settings": {}
+        }
+      ]
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "SONY ZV-E10",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000065",
+      "id": "macos-avcapture-fast",
+      "versioned_id": "macos-avcapture-fast",
+      "settings": {},
+      "mixers": 255,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "01 Host",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000066",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "custom_size": false,
+        "id_counter": 1,
+        "items": [
+          {
+            "name": "05 Camera Cutout",
+            "source_uuid": "81913fd1-5317-4dba-88ba-00000000006a",
+            "visible": true,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "area",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2
+            }
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "02 Demo",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000067",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "custom_size": false,
+        "id_counter": 2,
+        "items": [
+          {
+            "name": "macOS Screen 1",
+            "source_uuid": "81913fd1-5317-4dba-88ba-000000000064",
+            "visible": false,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "lanczos",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2
+            }
+          },
+          {
+            "name": "05 Camera Cutout",
+            "source_uuid": "81913fd1-5317-4dba-88ba-00000000006a",
+            "visible": true,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "area",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 1376,
+              "y": 792
+            },
+            "pos_rel": {
+              "x": 0.770370364189148,
+              "y": 0.46666666865348816
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 512,
+              "y": 288
+            },
+            "bounds_rel": {
+              "x": 0.9481481313705444,
+              "y": 0.5333333611488342
+            }
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "03 Terminal",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000068",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "custom_size": false,
+        "id_counter": 2,
+        "items": [
+          {
+            "name": "macOS Screen 1",
+            "source_uuid": "81913fd1-5317-4dba-88ba-000000000064",
+            "visible": false,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "lanczos",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2
+            }
+          },
+          {
+            "name": "05 Camera Cutout",
+            "source_uuid": "81913fd1-5317-4dba-88ba-00000000006a",
+            "visible": true,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 2,
+            "group_item_backup": false,
+            "scale_filter": "area",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 1504,
+              "y": 32
+            },
+            "pos_rel": {
+              "x": 1.0074074268341064,
+              "y": -0.9407407641410828
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 384,
+              "y": 216
+            },
+            "bounds_rel": {
+              "x": 0.7111111283302307,
+              "y": 0.4000000059604645
+            }
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "04 Screen Only",
+      "uuid": "81913fd1-5317-4dba-88ba-000000000069",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "custom_size": false,
+        "id_counter": 1,
+        "items": [
+          {
+            "name": "macOS Screen 1",
+            "source_uuid": "81913fd1-5317-4dba-88ba-000000000064",
+            "visible": false,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "lanczos",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2
+            }
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e"
+    },
+    {
+      "prev_ver": 553648131,
+      "name": "05 Camera Cutout",
+      "uuid": "81913fd1-5317-4dba-88ba-00000000006a",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "custom_size": false,
+        "id_counter": 1,
+        "items": [
+          {
+            "name": "SONY ZV-E10",
+            "source_uuid": "81913fd1-5317-4dba-88ba-000000000065",
+            "visible": true,
+            "locked": true,
+            "rot": 0.0,
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "id": 1,
+            "group_item_backup": false,
+            "scale_filter": "area",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "show_transition": {
+              "duration": 300
+            },
+            "hide_transition": {
+              "duration": 300
+            },
+            "private_settings": {},
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777910232544,
+              "y": -1
+            },
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.555555582046509,
+              "y": 2
+            }
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1.0,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "monitoring_type": 0,
+      "monitoring_enabled": false,
+      "hotkeys": {},
+      "private_settings": {},
+      "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+      "filters": [
+        {
+          "prev_ver": 553648131,
+          "name": "Background Removal",
+          "uuid": "81913fd1-5317-4dba-88ba-00000000006d",
+          "id": "background_removal",
+          "versioned_id": "background_removal",
+          "settings": {
+            "v2_PipelineId": 0,
+            "v2_RefineMaskEnabled": true,
+            "v2_MaskThreshold": 0.5,
+            "v2_BlurBg": false,
+            "v2_ReplaceBg": false,
+            "v2_LoadBudget": 0.75,
+            "v2_MaskRefinementMethod": 1
+          },
+          "mixers": 0,
+          "sync": 0,
+          "flags": 0,
+          "volume": 1.0,
+          "balance": 0.5,
+          "enabled": true,
+          "muted": false,
+          "monitoring_type": 0,
+          "monitoring_enabled": false,
+          "hotkeys": {},
+          "private_settings": {}
+        }
+      ]
+    }
+  ],
+  "groups": [],
+  "scene_order": [
+    {
+      "name": "01 Host"
+    },
+    {
+      "name": "02 Demo"
+    },
+    {
+      "name": "03 Terminal"
+    },
+    {
+      "name": "04 Screen Only"
+    },
+    {
+      "name": "05 Camera Cutout"
+    }
+  ],
+  "current_scene": "01 Host",
+  "current_program_scene": "01 Host",
+  "canvases": [],
+  "current_transition": "Cut",
+  "transition_duration": 200,
+  "transitions": [],
+  "quick_transitions": [],
+  "saved_projectors": [],
+  "modules": {},
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "version": 2
+}
